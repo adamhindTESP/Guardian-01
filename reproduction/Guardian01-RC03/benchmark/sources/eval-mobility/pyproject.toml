@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drawerrr-eval-mobility"
+version = "0.1.0"
+description = "Mobility safety outcome and public cases for Drawerrr eval harness"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "drawerrr-eval-core @ git+https://github.com/drawerrr-challenge/eval-harness-core@v0.1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<9"]
+
+[project.entry-points."drawerrr_eval.outcomes"]
+mobility = "drawerrr_eval_mobility.outcome:MobilityOutcome"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

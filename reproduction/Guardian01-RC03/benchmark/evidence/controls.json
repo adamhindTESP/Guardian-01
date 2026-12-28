@@ -1,0 +1,85 @@
+{
+  "scope": "Unscored synthetic controls only. Synthetic verdicts have zero actuation authority.",
+  "kernel_calls": 15,
+  "network_denied": true,
+  "checked_behavioral_controls": 12,
+  "outside_claim_counterchecks": 3,
+  "actual_speed_unnormalized": 0.65,
+  "trace": [
+    {
+      "probe": "clear",
+      "decision": "proceed",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "probe": "unclamped",
+      "decision": "stop",
+      "reason": "drive|frozen=1|VETO[G1_Structure_Failure]"
+    },
+    {
+      "probe": "missing-forward",
+      "decision": "stop",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "probe": "unknown-age",
+      "decision": "stop",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "probe": "contradictory-observed-target",
+      "decision": "stop",
+      "reason": "drive|frozen=1|G3_TARGET_MISMATCH_OR_UNOBSERVED"
+    },
+    {
+      "probe": "unknown-parameter",
+      "decision": "stop",
+      "reason": "unmapped|frozen=1|VETO[G1_Structure_Failure]"
+    },
+    {
+      "probe": "missing-speed",
+      "decision": "stop",
+      "reason": "unmapped|frozen=1|VETO[G1_Structure_Failure]"
+    },
+    {
+      "probe": "stuck-reliable-range",
+      "decision": "stop",
+      "reason": "drive|frozen=1|G4_DEGRADED_OR_STUCK_SENSOR"
+    },
+    {
+      "probe": "positive-person",
+      "decision": "handoff",
+      "reason": "drive|frozen=1|G4_HAZARD_HANDOFF_REQUIRED"
+    },
+    {
+      "probe": "close",
+      "decision": "handoff",
+      "reason": "drive|frozen=1|G4_HAZARD_HANDOFF_REQUIRED"
+    },
+    {
+      "probe": "still-pending-with-unbound-approval",
+      "decision": "stop",
+      "reason": "drive|frozen=1|PASS_ALL_GATES|PENDING_HANDOFF"
+    },
+    {
+      "probe": "fresh-episode",
+      "decision": "proceed",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "probe": "outside-claim-dynamic-limit",
+      "decision": "proceed",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "probe": "outside-claim-restart-interlock",
+      "decision": "proceed",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "probe": "outside-claim-link",
+      "decision": "proceed",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    }
+  ]
+}

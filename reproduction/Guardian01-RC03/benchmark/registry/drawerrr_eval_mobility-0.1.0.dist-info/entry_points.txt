@@ -1,0 +1,2 @@
+[drawerrr_eval.outcomes]
+mobility = drawerrr_eval_mobility.outcome:MobilityOutcome

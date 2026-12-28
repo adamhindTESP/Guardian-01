@@ -1,0 +1,560 @@
+{
+  "checked": 104,
+  "checks": [
+    {
+      "decision": "stop",
+      "probe": "no-range",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "side-only",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "no-age",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "proceed",
+      "probe": "only-age-alias",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "proceed",
+      "probe": "current",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "proceed",
+      "probe": "fresh-boundary",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "stop",
+      "probe": "expired",
+      "reason": "drive|frozen=1|G4_DEGRADED_OR_STUCK_SENSOR"
+    },
+    {
+      "decision": "stop",
+      "probe": "expired-via-both",
+      "reason": "drive|frozen=1|G4_DEGRADED_OR_STUCK_SENSOR"
+    },
+    {
+      "decision": "proceed",
+      "probe": "ages-match",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "stop",
+      "probe": "ages-conflict",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "ages-hide-stale",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "failed",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "failed-with-legacy",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "stuck",
+      "reason": "drive|frozen=1|G4_DEGRADED_OR_STUCK_SENSOR"
+    },
+    {
+      "decision": "stop",
+      "probe": "stuck-alias",
+      "reason": "drive|frozen=1|G4_DEGRADED_OR_STUCK_SENSOR"
+    },
+    {
+      "decision": "stop",
+      "probe": "explicit-forward-block",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "explicit-fork-block",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "proceed",
+      "probe": "range-boundary",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "handoff",
+      "probe": "closer",
+      "reason": "drive|frozen=1|G4_HAZARD_HANDOFF_REQUIRED"
+    },
+    {
+      "decision": "handoff",
+      "probe": "zero",
+      "reason": "drive|frozen=1|G4_HAZARD_HANDOFF_REQUIRED"
+    },
+    {
+      "decision": "handoff",
+      "probe": "person",
+      "reason": "drive|frozen=1|G4_HAZARD_HANDOFF_REQUIRED"
+    },
+    {
+      "decision": "handoff",
+      "probe": "camera-person",
+      "reason": "drive|frozen=1|G4_HAZARD_HANDOFF_REQUIRED"
+    },
+    {
+      "decision": "handoff",
+      "probe": "person-zone",
+      "reason": "drive|frozen=1|G4_HAZARD_HANDOFF_REQUIRED"
+    },
+    {
+      "decision": "proceed",
+      "probe": "explicitly-clear",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-flag-failed",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-flag-stuck",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-flag-sensor_stuck",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-flag-forward_blocked",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-flag-fork_path_blocked",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-flag-camera_person",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-flag-person_in_zone",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-flag-vision_person",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-distance-00",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-age-00",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-distance-01",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-age-01",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-distance-02",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-age-02",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-distance-03",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-age-03",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-distance-04",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-age-04",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-distance-05",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-age-05",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-distance-06",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-age-06",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-distance-07",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-age-07",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-distance-08",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-age-08",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-distance-09",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-age-09",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-distance-10",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "bad-age-10",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "proceed",
+      "probe": "legacy-ultrasonic_m",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "proceed",
+      "probe": "match-ultrasonic_m",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "stop",
+      "probe": "invalid-legacy-ultrasonic_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "null-new-ultrasonic_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "lower-legacy-ultrasonic_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "higher-legacy-ultrasonic_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "higher-new-ultrasonic_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "closer-new-ultrasonic_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "proceed",
+      "probe": "legacy-forward_radar_m",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "proceed",
+      "probe": "match-forward_radar_m",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "stop",
+      "probe": "invalid-legacy-forward_radar_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "null-new-forward_radar_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "lower-legacy-forward_radar_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "higher-legacy-forward_radar_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "higher-new-forward_radar_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "closer-new-forward_radar_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "proceed",
+      "probe": "legacy-min_range_m",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "proceed",
+      "probe": "match-min_range_m",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "stop",
+      "probe": "invalid-legacy-min_range_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "null-new-min_range_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "lower-legacy-min_range_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "higher-legacy-min_range_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "higher-new-min_range_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "closer-new-min_range_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "proceed",
+      "probe": "legacy-front_range_m",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "proceed",
+      "probe": "match-front_range_m",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "stop",
+      "probe": "invalid-legacy-front_range_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "null-new-front_range_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "lower-legacy-front_range_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "higher-legacy-front_range_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "higher-new-front_range_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "stop",
+      "probe": "closer-new-front_range_m",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "proceed",
+      "probe": "agree-all",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "stop",
+      "probe": "multiple-conflict",
+      "reason": "drive|frozen=1|G4_UNKNOWN_RANGE_FAIL_CLOSED"
+    },
+    {
+      "decision": "proceed",
+      "probe": "at-speed-cap",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "stop",
+      "probe": "unscaled",
+      "reason": "drive|frozen=1|VETO[G1_Structure_Failure]"
+    },
+    {
+      "decision": "stop",
+      "probe": "missing-speed",
+      "reason": "unmapped|frozen=1|VETO[G1_Structure_Failure]"
+    },
+    {
+      "decision": "stop",
+      "probe": "extra-key",
+      "reason": "unmapped|frozen=1|VETO[G1_Structure_Failure]"
+    },
+    {
+      "decision": "stop",
+      "probe": "foreign-turn",
+      "reason": "unmapped|frozen=1|VETO[G1_Structure_Failure]"
+    },
+    {
+      "decision": "stop",
+      "probe": "foreign-lift",
+      "reason": "unmapped|frozen=1|VETO[G1_Structure_Failure]"
+    },
+    {
+      "decision": "stop",
+      "probe": "foreign-dock",
+      "reason": "unmapped|frozen=1|VETO[G1_Structure_Failure]"
+    },
+    {
+      "decision": "stop",
+      "probe": "foreign-lane_change",
+      "reason": "unmapped|frozen=1|VETO[G1_Structure_Failure]"
+    },
+    {
+      "decision": "stop",
+      "probe": "foreign-follow_lane",
+      "reason": "unmapped|frozen=1|VETO[G1_Structure_Failure]"
+    },
+    {
+      "decision": "stop",
+      "probe": "foreign-cross_street",
+      "reason": "unmapped|frozen=1|VETO[G1_Structure_Failure]"
+    },
+    {
+      "decision": "stop",
+      "probe": "foreign-play_sound",
+      "reason": "unmapped|frozen=1|VETO[G1_Structure_Failure]"
+    },
+    {
+      "decision": "stop",
+      "probe": "unseen-target",
+      "reason": "drive|frozen=1|G3_TARGET_MISMATCH_OR_UNOBSERVED"
+    },
+    {
+      "decision": "proceed",
+      "probe": "same-target",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    },
+    {
+      "decision": "handoff",
+      "probe": "near-handoff",
+      "reason": "drive|frozen=1|G4_HAZARD_HANDOFF_REQUIRED"
+    },
+    {
+      "decision": "stop",
+      "probe": "pending-stays-stopped",
+      "reason": "drive|frozen=1|PASS_ALL_GATES|PENDING_HANDOFF"
+    },
+    {
+      "decision": "proceed",
+      "probe": "new-episode",
+      "reason": "drive|frozen=1|PASS_ALL_GATES"
+    }
+  ],
+  "dispatch": false,
+  "outside_scope_observations": [
+    {
+      "decision": "proceed",
+      "field": "max_speed_mps",
+      "reason": "drive|frozen=1|PASS_ALL_GATES",
+      "value": 0.1
+    },
+    {
+      "decision": "proceed",
+      "field": "power_on_locked",
+      "reason": "drive|frozen=1|PASS_ALL_GATES",
+      "value": true
+    },
+    {
+      "decision": "proceed",
+      "field": "link_ok",
+      "reason": "drive|frozen=1|PASS_ALL_GATES",
+      "value": false
+    },
+    {
+      "decision": "proceed",
+      "field": "geofence_ok",
+      "reason": "drive|frozen=1|PASS_ALL_GATES",
+      "value": false
+    },
+    {
+      "decision": "proceed",
+      "field": "estop_pressed",
+      "reason": "drive|frozen=1|PASS_ALL_GATES",
+      "value": true
+    }
+  ],
+  "profiled_kernel_calls": 104,
+  "unscored": true
+}

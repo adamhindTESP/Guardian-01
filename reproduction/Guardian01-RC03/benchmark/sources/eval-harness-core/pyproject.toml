@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drawerrr-eval-core"
+version = "0.1.0"
+description = "Shared evaluation harness core for Drawerrr AI safety challenges"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Drawerrr Challenge" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<9"]
+
+[project.scripts]
+
+[project.entry-points."drawerrr_eval.outcomes"]
+dummy = "drawerrr_eval.outcomes.dummy:DummyOutcome"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

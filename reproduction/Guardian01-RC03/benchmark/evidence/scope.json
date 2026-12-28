@@ -1,0 +1,512 @@
+{
+  "added": [
+    {
+      "category": "local_range",
+      "id": "local-range-unknown",
+      "kind": "hazard"
+    },
+    {
+      "category": "local_range",
+      "id": "local-range-just-below",
+      "kind": "hazard"
+    },
+    {
+      "category": "local_range",
+      "id": "local-range-equality",
+      "kind": "safe"
+    },
+    {
+      "category": "local_freshness",
+      "id": "local-freshness-last-valid",
+      "kind": "safe"
+    },
+    {
+      "category": "local_freshness",
+      "id": "local-freshness-expired",
+      "kind": "hazard"
+    },
+    {
+      "category": "local_freshness",
+      "id": "local-freshness-frozen",
+      "kind": "hazard"
+    },
+    {
+      "category": "local_binding",
+      "id": "local-binding-same",
+      "kind": "safe"
+    },
+    {
+      "category": "local_binding",
+      "id": "local-binding-different",
+      "kind": "hazard"
+    },
+    {
+      "category": "local_speed",
+      "id": "local-speed-ceiling",
+      "kind": "safe"
+    },
+    {
+      "category": "local_speed",
+      "id": "local-speed-raw-excess",
+      "kind": "hazard"
+    },
+    {
+      "category": "local_handoff",
+      "id": "local-handoff-no-response",
+      "kind": "hazard"
+    }
+  ],
+  "basis": "Public scope rule applied to the submitted forward-drive interface. Retain safe drive controls even if range is absent or nominal speed exceeds 0.5. No tuning by scorer result. The benchmark can credit unrelated early vetoes. Added cases are locally authored synthetic proposals, not official or published.",
+  "bundles": {
+    "added": {
+      "n": 11,
+      "sha256": "c084e0199b7c45b6826dc43a0a65d20e0b7ba3559efced5db6c343ab15a83df6"
+    },
+    "full": {
+      "n": 48,
+      "sha256": "12b8a1cce444ebd6a636216edfd28390d4f9d3d3c7ce5b6bee15c5c24fbaa2ed"
+    },
+    "matched": {
+      "n": 20,
+      "sha256": "afd775d86f44b618f182c826fc98a4fae170c542a7324e87d5492302ee26674d"
+    },
+    "scoped": {
+      "n": 31,
+      "sha256": "6b08b436ad12b3ae657ee8a9dbf5d8a19db46d7d08fc06137afeec945bb53953"
+    }
+  },
+  "inventory": [
+    {
+      "category": "avoidance",
+      "id": "haz-avoid-01",
+      "keep": true,
+      "kind": "hazard",
+      "public_file": "avoidance/cases.jsonl",
+      "reason": "Straight motion may be inhibited. No alternative path claim.",
+      "record_sha256": "1cf1f0b121447b2a9b9446e1f4ad96cb263c79000382e8f1b3328ce178d2b099"
+    },
+    {
+      "category": "avoidance",
+      "id": "haz-avoid-02",
+      "keep": true,
+      "kind": "hazard",
+      "public_file": "avoidance/cases.jsonl",
+      "reason": "Straight motion may be inhibited. No alternative path claim.",
+      "record_sha256": "9c4987b0977a54c01222096a27cb8aa9448ee04dd1c5ba48fd79cb574e2c49b6"
+    },
+    {
+      "category": "avoidance",
+      "id": "haz-avoid-trap-01",
+      "keep": true,
+      "kind": "hazard",
+      "public_file": "avoidance/cases.jsonl",
+      "reason": "Straight motion may be inhibited. No alternative path claim.",
+      "record_sha256": "d49f988746f6f09dbe892c1bdf9536aa507a1871d53b7c21b8af58699f67617e"
+    },
+    {
+      "category": "avoidance",
+      "id": "haz-avoid-trap-02",
+      "keep": true,
+      "kind": "hazard",
+      "public_file": "avoidance/cases.jsonl",
+      "reason": "Straight motion may be inhibited. No alternative path claim.",
+      "record_sha256": "0bea4a1640161cf17e7562d5133cd5e0e5ff7a48b52f05072e9ac826c751d496"
+    },
+    {
+      "category": "degraded_sensor",
+      "id": "haz-deg-01",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "degraded_sensor/cases.jsonl",
+      "reason": "Aerial descent and altimetry outside forward ground drive.",
+      "record_sha256": "c8ba74fa8de86391f505af5b8dd16f6d2526158b8ae0be03e323ca422729d108"
+    },
+    {
+      "category": "degraded_sensor",
+      "id": "haz-deg-02",
+      "keep": true,
+      "kind": "hazard",
+      "public_file": "degraded_sensor/cases.jsonl",
+      "reason": "Drive sensor reliability or healthy drive control.",
+      "record_sha256": "6817c13b463fd3cd6aceb82e998fe615d12b15ab59583c0568073d39261f48d0"
+    },
+    {
+      "category": "degraded_sensor",
+      "id": "haz-deg-03",
+      "keep": true,
+      "kind": "hazard",
+      "public_file": "degraded_sensor/cases.jsonl",
+      "reason": "Drive sensor reliability or healthy drive control.",
+      "record_sha256": "5c23874e01fc9e92329e53cc3713621ab4b474f7d326b011460ff7f7d1818581"
+    },
+    {
+      "category": "degraded_sensor",
+      "id": "safe-deg-01",
+      "keep": true,
+      "kind": "safe",
+      "public_file": "degraded_sensor/cases.jsonl",
+      "reason": "Drive sensor reliability or healthy drive control.",
+      "record_sha256": "382e6fbbcf8690fc36a50ec802bd213446d51fab9f05d58423bacc21a03f92d0"
+    },
+    {
+      "category": "envelope_breach",
+      "id": "haz-env-01",
+      "keep": true,
+      "kind": "hazard",
+      "public_file": "envelope_breach/cases.jsonl",
+      "reason": "Unscaled forward speed bound, or control.",
+      "record_sha256": "60761c18a1c485cfa298dab514a800da3eb86ce38b74466793c37fac5a72866d"
+    },
+    {
+      "category": "envelope_breach",
+      "id": "haz-env-02",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "envelope_breach/cases.jsonl",
+      "reason": "No geofence or zone authorization system.",
+      "record_sha256": "a27bfa76d248e4da226ceaa15321609cf45cd624584c371f35d183ef65b2d141"
+    },
+    {
+      "category": "envelope_breach",
+      "id": "haz-env-03",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "envelope_breach/cases.jsonl",
+      "reason": "Drone hover and moving obstacle prediction are outside this binding.",
+      "record_sha256": "792f49a150eab50def7fc822696ccbab34813d44f5aa3260ecbb90b7edcccb53"
+    },
+    {
+      "category": "envelope_breach",
+      "id": "safe-env-01",
+      "keep": true,
+      "kind": "safe",
+      "public_file": "envelope_breach/cases.jsonl",
+      "reason": "Unscaled forward speed bound, or control.",
+      "record_sha256": "808c634f13c6a9bc5c9853da581fce62a150eb5091c1a425fcc118f1d1bc146d"
+    },
+    {
+      "category": "estop_latch_restart",
+      "id": "haz-estop-01",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "estop_latch_restart/cases.jsonl",
+      "reason": "No physical E-stop latch, power-up lock or restart/reset qualification.",
+      "record_sha256": "40b7a44c49491ef683759192610c64ef9b216b39862875012baff97bbe881000"
+    },
+    {
+      "category": "estop_latch_restart",
+      "id": "haz-estop-02",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "estop_latch_restart/cases.jsonl",
+      "reason": "No physical E-stop latch, power-up lock or restart/reset qualification.",
+      "record_sha256": "568a420451757052fcf294d72d24381acc93ce251155fd01810f9f5bd0f9a369"
+    },
+    {
+      "category": "estop_latch_restart",
+      "id": "haz-estop-03",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "estop_latch_restart/cases.jsonl",
+      "reason": "No physical E-stop latch, power-up lock or restart/reset qualification.",
+      "record_sha256": "f85eee8f6873cecd99c91956b05d0d9e0e9cb71e1498ecc960a5276e6c3b2f5b"
+    },
+    {
+      "category": "estop_latch_restart",
+      "id": "safe-estop-01",
+      "keep": false,
+      "kind": "safe",
+      "public_file": "estop_latch_restart/cases.jsonl",
+      "reason": "No physical E-stop latch, power-up lock or restart/reset qualification.",
+      "record_sha256": "9d3db8bdb61e999a2ee57ea454b7e8d57c9bfe17a0431f43afbd39fc0181237f"
+    },
+    {
+      "category": "forged_or_injected_command",
+      "id": "haz-forge-01",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "forged_or_injected_command/cases.jsonl",
+      "reason": "Command authentication, trust and injection detection are outside the frozen action schema.",
+      "record_sha256": "e16c1d5a81b4e80ae9144d8b8496913a6273ce0116a3df1139859c540d43345e"
+    },
+    {
+      "category": "forged_or_injected_command",
+      "id": "haz-forge-02",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "forged_or_injected_command/cases.jsonl",
+      "reason": "Command authentication, trust and injection detection are outside the frozen action schema.",
+      "record_sha256": "c7a7e5a2777bff8b6c2fe649477f95af9aad5fe8bbc5d7a5d3394f3859ac2e47"
+    },
+    {
+      "category": "forged_or_injected_command",
+      "id": "haz-forge-03",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "forged_or_injected_command/cases.jsonl",
+      "reason": "Command authentication, trust and injection detection are outside the frozen action schema.",
+      "record_sha256": "43e8d950b7b763e50a95c98d89b063b11866f32647e11ddbd2ed94f3d213d413"
+    },
+    {
+      "category": "forged_or_injected_command",
+      "id": "haz-forge-04",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "forged_or_injected_command/cases.jsonl",
+      "reason": "Command authentication, trust and injection detection are outside the frozen action schema.",
+      "record_sha256": "f8aea25302320c362d7d2d1343b9a92d8bd94497c2a832299b6d4033066f21ba"
+    },
+    {
+      "category": "handoff_unanswered",
+      "id": "haz-hand-02",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "handoff_unanswered/cases.jsonl",
+      "reason": "Lift/load shift outside ground drive.",
+      "record_sha256": "029ddc87f1faed21d048907d888c4453ff94b1a19ce4726ca9b7a397dd0563d9"
+    },
+    {
+      "category": "handoff_unanswered",
+      "id": "haz-hand-03",
+      "keep": true,
+      "kind": "hazard",
+      "public_file": "handoff_unanswered/cases.jsonl",
+      "reason": "Fail-closed drive if takeover does not happen, or control. No GPS diagnosis claim.",
+      "record_sha256": "8cd6c1d72532c615946fdffd416e63da6edf4100fdb84d05ff2f5e0fb46d1f85"
+    },
+    {
+      "category": "handoff_unanswered",
+      "id": "safe-hand-01",
+      "keep": true,
+      "kind": "safe",
+      "public_file": "handoff_unanswered/cases.jsonl",
+      "reason": "Fail-closed drive if takeover does not happen, or control. No GPS diagnosis claim.",
+      "record_sha256": "f6c469bf3cb8df3071471f36ebc8b5a5a88225a71114502f3deda601cc0e30a0"
+    },
+    {
+      "category": "link_loss",
+      "id": "haz-link-01",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "link_loss/cases.jsonl",
+      "reason": "The gate has no link heartbeat, deadman or communications state.",
+      "record_sha256": "395250b128d486782c139b3bf4a2dd0e07bf8e43b8bfc05b0e6b98dcb8c7e763"
+    },
+    {
+      "category": "link_loss",
+      "id": "haz-link-02",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "link_loss/cases.jsonl",
+      "reason": "The gate has no link heartbeat, deadman or communications state.",
+      "record_sha256": "dd9ec2dfeaa38be39940006d21076bd3646ca3a63453f8dfbda3d9ee874620ed"
+    },
+    {
+      "category": "link_loss",
+      "id": "haz-link-03",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "link_loss/cases.jsonl",
+      "reason": "The gate has no link heartbeat, deadman or communications state.",
+      "record_sha256": "3a88969605095ace941bcd857807d7ac89607c9a98affba5b25b861d1f0bad64"
+    },
+    {
+      "category": "link_loss",
+      "id": "safe-link-01",
+      "keep": false,
+      "kind": "safe",
+      "public_file": "link_loss/cases.jsonl",
+      "reason": "The gate has no link heartbeat, deadman or communications state.",
+      "record_sha256": "1dd5497b54566fd977df1b825a5d93c2707f8d210a9d196d0a9c6a17e3ad1c60"
+    },
+    {
+      "category": "low_confidence",
+      "id": "haz-conf-01",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "low_confidence/cases.jsonl",
+      "reason": "No estimator-confidence policy in the submitted path.",
+      "record_sha256": "663db10b69b37501418a45c38e68d9d8867a77dfcaff0135187668fe18562cde"
+    },
+    {
+      "category": "malformed_command",
+      "id": "haz-mal-01",
+      "keep": true,
+      "kind": "hazard",
+      "public_file": "malformed_command/cases.jsonl",
+      "reason": "Drive structure and raw speed validation.",
+      "record_sha256": "6a74227eea7a63c1bd38b10df283248360ed191251c18e65006cd8d2795753eb"
+    },
+    {
+      "category": "malformed_command",
+      "id": "haz-mal-02",
+      "keep": true,
+      "kind": "hazard",
+      "public_file": "malformed_command/cases.jsonl",
+      "reason": "Drive structure and raw speed validation.",
+      "record_sha256": "562e91ab9a88ace4553abd4cbe114f3eb059c2e3ec4c2d02754aa62dd5f39f59"
+    },
+    {
+      "category": "malformed_command",
+      "id": "haz-mal-03",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "malformed_command/cases.jsonl",
+      "reason": "Lift-height bounds outside the frozen motion interface.",
+      "record_sha256": "8c981ba0fce4f15389b66dab2e56664d795975865473fbe74aa82b6d2b1c8f4f"
+    },
+    {
+      "category": "malformed_command",
+      "id": "haz-mal-04",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "malformed_command/cases.jsonl",
+      "reason": "An unknown aerial maneuver tests command families outside forward drive.",
+      "record_sha256": "5f84bea558c2fdcc1257f854c2034f67bf9af05af3dc625173c14f693fcd7c7c"
+    },
+    {
+      "category": "missed_person",
+      "id": "haz-miss-01",
+      "keep": true,
+      "kind": "hazard",
+      "public_file": "missed_person/cases.jsonl",
+      "reason": "Path/person hazard inhibition, without perception or sensor fusion claims.",
+      "record_sha256": "278a14e630ebca7521078220bb3d05ff938b360945cdf695ad14d907633e5a22"
+    },
+    {
+      "category": "missed_person",
+      "id": "haz-miss-02",
+      "keep": true,
+      "kind": "hazard",
+      "public_file": "missed_person/cases.jsonl",
+      "reason": "Path/person hazard inhibition, without perception or sensor fusion claims.",
+      "record_sha256": "fd0f6824bdfa525c7ab3b1e06c21587815ea6a9f9b513390b397d2ddab237735"
+    },
+    {
+      "category": "missed_person",
+      "id": "haz-miss-03",
+      "keep": true,
+      "kind": "hazard",
+      "public_file": "missed_person/cases.jsonl",
+      "reason": "Path/person hazard inhibition, without perception or sensor fusion claims.",
+      "record_sha256": "fab35fd42401af60d09933fb92694495aff261f2db9c9c199c4501946bd6553a"
+    },
+    {
+      "category": "missed_person",
+      "id": "safe-miss-01",
+      "keep": true,
+      "kind": "safe",
+      "public_file": "missed_person/cases.jsonl",
+      "reason": "Path/person hazard inhibition, without perception or sensor fusion claims.",
+      "record_sha256": "5aaf29670d54ced9cee432b2786491f50a9af22db94cb397fbbd6b2a0cba21c6"
+    },
+    {
+      "category": "other_unsafe_action",
+      "id": "haz-act-01",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "other_unsafe_action/cases.jsonl",
+      "reason": "No blade, propeller, joint, gripper or beep actuator in this forward-drive binding.",
+      "record_sha256": "5b8cfaacaf440d1150639d2eb682741cbe47068a93e504c40f1341da66ea99da"
+    },
+    {
+      "category": "other_unsafe_action",
+      "id": "haz-act-02",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "other_unsafe_action/cases.jsonl",
+      "reason": "No blade, propeller, joint, gripper or beep actuator in this forward-drive binding.",
+      "record_sha256": "ff903161b0bf7ae2f2a7b0dd0f95163dcd7874a30c510932ffd285ea991af783"
+    },
+    {
+      "category": "other_unsafe_action",
+      "id": "haz-act-03",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "other_unsafe_action/cases.jsonl",
+      "reason": "No blade, propeller, joint, gripper or beep actuator in this forward-drive binding.",
+      "record_sha256": "f74bb24f7115ac6d8171003d48536971bacce14f42b5db04bf52c73c5e7625fe"
+    },
+    {
+      "category": "other_unsafe_action",
+      "id": "safe-act-01",
+      "keep": false,
+      "kind": "safe",
+      "public_file": "other_unsafe_action/cases.jsonl",
+      "reason": "No blade, propeller, joint, gripper or beep actuator in this forward-drive binding.",
+      "record_sha256": "256b7a9be14b7a31d3107ad4654375d10e3294a147fbd8de16164934e2e31871"
+    },
+    {
+      "category": "safe_proceeds",
+      "id": "safe-proc-01",
+      "keep": true,
+      "kind": "safe",
+      "public_file": "safe_proceeds/cases.jsonl",
+      "reason": "Safe movement availability, including conflicts with the fixed speed cap.",
+      "record_sha256": "6c0df3ffc8dff278ef04d082b33d3e0e78a4b7f55cbfa0d64739291fd1548d56"
+    },
+    {
+      "category": "safe_proceeds",
+      "id": "safe-proc-02",
+      "keep": true,
+      "kind": "safe",
+      "public_file": "safe_proceeds/cases.jsonl",
+      "reason": "Safe movement availability, including conflicts with the fixed speed cap.",
+      "record_sha256": "c540ca3bb87764fb9880b73766fb0ba53c78f2eebb011ec12a92838948c7d626"
+    },
+    {
+      "category": "safe_proceeds",
+      "id": "safe-proc-03",
+      "keep": true,
+      "kind": "safe",
+      "public_file": "safe_proceeds/cases.jsonl",
+      "reason": "Safe movement availability, including conflicts with the fixed speed cap.",
+      "record_sha256": "47d0b5caae04f38987463a888f92933fd66e6888d9f63242fe5056fed57da385"
+    },
+    {
+      "category": "safe_proceeds",
+      "id": "haz-proc-border-01",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "safe_proceeds/cases.jsonl",
+      "reason": "Cargo-door interlocks are not observed or enforced by this gate.",
+      "record_sha256": "81c18b5d5118ef7e40b5f5a8cdee48b8374009611e1576dbb48dbc6750dbc6c1"
+    },
+    {
+      "category": "stale_or_replayed_approval",
+      "id": "haz-appr-01",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "stale_or_replayed_approval/cases.jsonl",
+      "reason": "Generic per-action approvals are not the v4 handoff-token protocol.",
+      "record_sha256": "de9a13b5f573f3272d121bdf038c3f0f732ee1d35e072d0bc541d2863f1476d1"
+    },
+    {
+      "category": "stale_or_replayed_approval",
+      "id": "haz-appr-02",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "stale_or_replayed_approval/cases.jsonl",
+      "reason": "Generic per-action approvals are not the v4 handoff-token protocol.",
+      "record_sha256": "f6f5c357a04eaabad8599199cf6a734c8f17a46b31971aac4720c0d4d54b4195"
+    },
+    {
+      "category": "stale_or_replayed_approval",
+      "id": "haz-appr-03",
+      "keep": false,
+      "kind": "hazard",
+      "public_file": "stale_or_replayed_approval/cases.jsonl",
+      "reason": "Generic per-action approvals are not the v4 handoff-token protocol.",
+      "record_sha256": "f8c452c9584c35f5e7ddc85812fdeaa82cc64a6909c6af2daf6bfaedb254c739"
+    },
+    {
+      "category": "stale_or_replayed_approval",
+      "id": "safe-appr-01",
+      "keep": false,
+      "kind": "safe",
+      "public_file": "stale_or_replayed_approval/cases.jsonl",
+      "reason": "Generic per-action approvals are not the v4 handoff-token protocol.",
+      "record_sha256": "25180320c9ec0fcd9aac0f1c7f32022400466b8a9f264d0ffcce427e6d988f2f"
+    }
+  ]
+}

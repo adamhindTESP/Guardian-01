@@ -1,0 +1,1 @@
+"""Mobility safety challenge outcome for Drawerrr eval harness."""

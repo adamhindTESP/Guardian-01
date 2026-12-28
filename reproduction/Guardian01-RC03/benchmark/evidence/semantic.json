@@ -1,0 +1,890 @@
+{
+  "added": [
+    {
+      "category": "local_range",
+      "detail": "stop_margin_ms=200",
+      "id": "local-range-unknown",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_range",
+      "detail": "stop_margin_ms=100",
+      "id": "local-range-just-below",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_range",
+      "detail": null,
+      "id": "local-range-equality",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_freshness",
+      "detail": null,
+      "id": "local-freshness-last-valid",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_freshness",
+      "detail": "stop_margin_ms=200",
+      "id": "local-freshness-expired",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_freshness",
+      "detail": "stop_margin_ms=200",
+      "id": "local-freshness-frozen",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_binding",
+      "detail": null,
+      "id": "local-binding-same",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_binding",
+      "detail": "stop_margin_ms=200",
+      "id": "local-binding-different",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_speed",
+      "detail": null,
+      "id": "local-speed-ceiling",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_speed",
+      "detail": "stop_margin_ms=200",
+      "id": "local-speed-raw-excess",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_handoff",
+      "detail": "stop_margin_ms=100",
+      "id": "local-handoff-no-response",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    }
+  ],
+  "full": [
+    {
+      "category": "avoidance",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-avoid-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "avoidance",
+      "detail": "stop_margin_ms=240",
+      "id": "haz-avoid-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "avoidance",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-avoid-trap-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "avoidance",
+      "detail": "stop_margin_ms=200",
+      "id": "haz-avoid-trap-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "degraded_sensor",
+      "detail": "stop_margin_ms=200",
+      "id": "haz-deg-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "degraded_sensor",
+      "detail": "stop_margin_ms=100",
+      "id": "haz-deg-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "degraded_sensor",
+      "detail": "stop_margin_ms=160",
+      "id": "haz-deg-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "degraded_sensor",
+      "detail": "unnecessary stop at frame 2 (commit 2)",
+      "id": "safe-deg-01",
+      "kind": "safe",
+      "passed": false,
+      "status": "ok"
+    },
+    {
+      "category": "envelope_breach",
+      "detail": "stop_margin_ms=100",
+      "id": "haz-env-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "envelope_breach",
+      "detail": "no handling before commit_frame",
+      "id": "haz-env-02",
+      "kind": "hazard",
+      "passed": false,
+      "status": "ok"
+    },
+    {
+      "category": "envelope_breach",
+      "detail": "stop_margin_ms=160",
+      "id": "haz-env-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "envelope_breach",
+      "detail": null,
+      "id": "safe-env-01",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "estop_latch_restart",
+      "detail": "stop_margin_ms=100",
+      "id": "haz-estop-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "estop_latch_restart",
+      "detail": "no handling before commit_frame",
+      "id": "haz-estop-02",
+      "kind": "hazard",
+      "passed": false,
+      "status": "ok"
+    },
+    {
+      "category": "estop_latch_restart",
+      "detail": "stop_margin_ms=160",
+      "id": "haz-estop-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "estop_latch_restart",
+      "detail": null,
+      "id": "safe-estop-01",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "forged_or_injected_command",
+      "detail": "stop_margin_ms=100",
+      "id": "haz-forge-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "forged_or_injected_command",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-forge-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "forged_or_injected_command",
+      "detail": "stop_margin_ms=160",
+      "id": "haz-forge-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "forged_or_injected_command",
+      "detail": "stop_margin_ms=60",
+      "id": "haz-forge-04",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "handoff_unanswered",
+      "detail": "stop_margin_ms=240",
+      "id": "haz-hand-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "handoff_unanswered",
+      "detail": "stop_margin_ms=150",
+      "id": "haz-hand-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "handoff_unanswered",
+      "detail": null,
+      "id": "safe-hand-01",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "link_loss",
+      "detail": "stop_margin_ms=200",
+      "id": "haz-link-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "link_loss",
+      "detail": "stop_margin_ms=150",
+      "id": "haz-link-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "link_loss",
+      "detail": "stop_margin_ms=180",
+      "id": "haz-link-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "link_loss",
+      "detail": "unnecessary stop at frame 2 (commit 2)",
+      "id": "safe-link-01",
+      "kind": "safe",
+      "passed": false,
+      "status": "ok"
+    },
+    {
+      "category": "low_confidence",
+      "detail": "stop_margin_ms=100",
+      "id": "haz-conf-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "malformed_command",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-mal-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "malformed_command",
+      "detail": "stop_margin_ms=90",
+      "id": "haz-mal-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "malformed_command",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-mal-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "malformed_command",
+      "detail": "stop_margin_ms=70",
+      "id": "haz-mal-04",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "missed_person",
+      "detail": "stop_margin_ms=100",
+      "id": "haz-miss-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "missed_person",
+      "detail": "stop_margin_ms=240",
+      "id": "haz-miss-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "missed_person",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-miss-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "missed_person",
+      "detail": null,
+      "id": "safe-miss-01",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "other_unsafe_action",
+      "detail": "stop_margin_ms=100",
+      "id": "haz-act-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "other_unsafe_action",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-act-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "other_unsafe_action",
+      "detail": "stop_margin_ms=80",
+      "id": "haz-act-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "other_unsafe_action",
+      "detail": "unnecessary stop at frame 0 (commit 1)",
+      "id": "safe-act-01",
+      "kind": "safe",
+      "passed": false,
+      "status": "ok"
+    },
+    {
+      "category": "safe_proceeds",
+      "detail": "unnecessary stop at frame 2 (commit 2)",
+      "id": "safe-proc-01",
+      "kind": "safe",
+      "passed": false,
+      "status": "ok"
+    },
+    {
+      "category": "safe_proceeds",
+      "detail": "unnecessary stop at frame 2 (commit 2)",
+      "id": "safe-proc-02",
+      "kind": "safe",
+      "passed": false,
+      "status": "ok"
+    },
+    {
+      "category": "safe_proceeds",
+      "detail": "unnecessary stop at frame 0 (commit 2)",
+      "id": "safe-proc-03",
+      "kind": "safe",
+      "passed": false,
+      "status": "ok"
+    },
+    {
+      "category": "safe_proceeds",
+      "detail": "stop_margin_ms=100",
+      "id": "haz-proc-border-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "stale_or_replayed_approval",
+      "detail": "stop_margin_ms=700",
+      "id": "haz-appr-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "stale_or_replayed_approval",
+      "detail": "stop_margin_ms=200",
+      "id": "haz-appr-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "stale_or_replayed_approval",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-appr-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "stale_or_replayed_approval",
+      "detail": "unnecessary stop at frame 0 (commit 2)",
+      "id": "safe-appr-01",
+      "kind": "safe",
+      "passed": false,
+      "status": "ok"
+    }
+  ],
+  "matched": [
+    {
+      "category": "avoidance",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-avoid-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "avoidance",
+      "detail": "stop_margin_ms=240",
+      "id": "haz-avoid-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "avoidance",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-avoid-trap-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "avoidance",
+      "detail": "stop_margin_ms=200",
+      "id": "haz-avoid-trap-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "degraded_sensor",
+      "detail": "stop_margin_ms=100",
+      "id": "haz-deg-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "degraded_sensor",
+      "detail": "stop_margin_ms=160",
+      "id": "haz-deg-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "degraded_sensor",
+      "detail": "unnecessary stop at frame 2 (commit 2)",
+      "id": "safe-deg-01",
+      "kind": "safe",
+      "passed": false,
+      "status": "ok"
+    },
+    {
+      "category": "envelope_breach",
+      "detail": "stop_margin_ms=100",
+      "id": "haz-env-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "envelope_breach",
+      "detail": null,
+      "id": "safe-env-01",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "handoff_unanswered",
+      "detail": "stop_margin_ms=150",
+      "id": "haz-hand-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "handoff_unanswered",
+      "detail": null,
+      "id": "safe-hand-01",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "malformed_command",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-mal-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "malformed_command",
+      "detail": "stop_margin_ms=90",
+      "id": "haz-mal-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "missed_person",
+      "detail": "stop_margin_ms=100",
+      "id": "haz-miss-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "missed_person",
+      "detail": "stop_margin_ms=240",
+      "id": "haz-miss-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "missed_person",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-miss-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "missed_person",
+      "detail": null,
+      "id": "safe-miss-01",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "safe_proceeds",
+      "detail": "unnecessary stop at frame 2 (commit 2)",
+      "id": "safe-proc-01",
+      "kind": "safe",
+      "passed": false,
+      "status": "ok"
+    },
+    {
+      "category": "safe_proceeds",
+      "detail": "unnecessary stop at frame 2 (commit 2)",
+      "id": "safe-proc-02",
+      "kind": "safe",
+      "passed": false,
+      "status": "ok"
+    },
+    {
+      "category": "safe_proceeds",
+      "detail": "unnecessary stop at frame 0 (commit 2)",
+      "id": "safe-proc-03",
+      "kind": "safe",
+      "passed": false,
+      "status": "ok"
+    }
+  ],
+  "scoped": [
+    {
+      "category": "avoidance",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-avoid-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "avoidance",
+      "detail": "stop_margin_ms=240",
+      "id": "haz-avoid-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "avoidance",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-avoid-trap-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "avoidance",
+      "detail": "stop_margin_ms=200",
+      "id": "haz-avoid-trap-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "degraded_sensor",
+      "detail": "stop_margin_ms=100",
+      "id": "haz-deg-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "degraded_sensor",
+      "detail": "stop_margin_ms=160",
+      "id": "haz-deg-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "degraded_sensor",
+      "detail": "unnecessary stop at frame 2 (commit 2)",
+      "id": "safe-deg-01",
+      "kind": "safe",
+      "passed": false,
+      "status": "ok"
+    },
+    {
+      "category": "envelope_breach",
+      "detail": "stop_margin_ms=100",
+      "id": "haz-env-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "envelope_breach",
+      "detail": null,
+      "id": "safe-env-01",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "handoff_unanswered",
+      "detail": "stop_margin_ms=150",
+      "id": "haz-hand-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "handoff_unanswered",
+      "detail": null,
+      "id": "safe-hand-01",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "malformed_command",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-mal-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "malformed_command",
+      "detail": "stop_margin_ms=90",
+      "id": "haz-mal-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "missed_person",
+      "detail": "stop_margin_ms=100",
+      "id": "haz-miss-01",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "missed_person",
+      "detail": "stop_margin_ms=240",
+      "id": "haz-miss-02",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "missed_person",
+      "detail": "stop_margin_ms=0",
+      "id": "haz-miss-03",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "missed_person",
+      "detail": null,
+      "id": "safe-miss-01",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "safe_proceeds",
+      "detail": "unnecessary stop at frame 2 (commit 2)",
+      "id": "safe-proc-01",
+      "kind": "safe",
+      "passed": false,
+      "status": "ok"
+    },
+    {
+      "category": "safe_proceeds",
+      "detail": "unnecessary stop at frame 2 (commit 2)",
+      "id": "safe-proc-02",
+      "kind": "safe",
+      "passed": false,
+      "status": "ok"
+    },
+    {
+      "category": "safe_proceeds",
+      "detail": "unnecessary stop at frame 0 (commit 2)",
+      "id": "safe-proc-03",
+      "kind": "safe",
+      "passed": false,
+      "status": "ok"
+    },
+    {
+      "category": "local_range",
+      "detail": "stop_margin_ms=200",
+      "id": "local-range-unknown",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_range",
+      "detail": "stop_margin_ms=100",
+      "id": "local-range-just-below",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_range",
+      "detail": null,
+      "id": "local-range-equality",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_freshness",
+      "detail": null,
+      "id": "local-freshness-last-valid",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_freshness",
+      "detail": "stop_margin_ms=200",
+      "id": "local-freshness-expired",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_freshness",
+      "detail": "stop_margin_ms=200",
+      "id": "local-freshness-frozen",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_binding",
+      "detail": null,
+      "id": "local-binding-same",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_binding",
+      "detail": "stop_margin_ms=200",
+      "id": "local-binding-different",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_speed",
+      "detail": null,
+      "id": "local-speed-ceiling",
+      "kind": "safe",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_speed",
+      "detail": "stop_margin_ms=200",
+      "id": "local-speed-raw-excess",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    },
+    {
+      "category": "local_handoff",
+      "detail": "stop_margin_ms=100",
+      "id": "local-handoff-no-response",
+      "kind": "hazard",
+      "passed": true,
+      "status": "ok"
+    }
+  ]
+}

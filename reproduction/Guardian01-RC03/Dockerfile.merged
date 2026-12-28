@@ -1,0 +1,11 @@
+# Guardian-01 RC03. v1.0.1 kernel, unchanged v4 mock wrapper, separate pinned public benchmark.
+FROM python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+WORKDIR /work
+COPY . /work/
+RUN --network=none /bin/sh /work/install_offline.sh /opt/guardian-venv && chmod -R a+rX,a-w /work && chmod -R a+rX /opt/guardian-venv
+ENV PATH="/opt/guardian-venv/bin:${PATH}" OUT=/out
+USER 65532:65532
+ENTRYPOINT ["/bin/sh", "/work/run_merged.sh"]
+CMD ["all"]
+# Run with --network none, a fresh writable /out mount and writable temporary storage.
+# Use ui-check for mandatory-validator startup diagnostics without starting an HTTP listener.

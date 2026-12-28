@@ -1,0 +1,223 @@
+{
+  "base_image": "python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34",
+  "drive_kit_bytes": 38763,
+  "drive_kit_sha256": "5badbf0abc9ea415e52492a8e7b11703a4f46ab82712292f26f6c4f912e928a8",
+  "drive_members": {
+    "Dockerfile.merged": {
+      "disposition": "replaced packaging",
+      "original_sha256": "6a2ff5ff169746a9b8ae24db3e65e5d058a7c59620c6ef4816bbcde889467f01"
+    },
+    "make_receipt.py": {
+      "disposition": "byte-identical",
+      "original_sha256": "88e6c4a8e990dce2bd2fac71774ba081b0b4d4540ec4f03a43b31a3b75ade681"
+    },
+    "mobility_replay/fetch_mrclam.sh": {
+      "disposition": "byte-identical",
+      "original_sha256": "7d35426d190cecd6d7cfec6492ed771c628acde118699b441ce3e03abfc0f20f"
+    },
+    "mobility_replay/gate.py": {
+      "disposition": "byte-identical",
+      "original_sha256": "c4dbc8e36159ea00460bb960a4f3389bba9315ae6ef5a3bf9d672c93fb2d4f1b"
+    },
+    "mobility_replay/handoff_ui.py": {
+      "disposition": "byte-identical",
+      "original_sha256": "65edd67ea3dec511fb57ba7d374b996769c185b4476781faa5a1babae1fc97b1"
+    },
+    "mobility_replay/mock_receiver.py": {
+      "disposition": "byte-identical",
+      "original_sha256": "4cafb3e8ed6cf2b3b9712be05f9fc846f8b9f79d9cac7260628422c7eae1d427"
+    },
+    "mobility_replay/replay.py": {
+      "disposition": "byte-identical",
+      "original_sha256": "3d653e604759fa825ae87e21571b59ccfb16a039c23e0916939c9685a5124f51"
+    },
+    "parity_crosscheck.py": {
+      "disposition": "byte-identical",
+      "original_sha256": "2583f4be57ec8ff9801e7b81689f81d263e4faa8e4d117d489569c2ff15b7623"
+    },
+    "run_baseline.sh": {
+      "disposition": "replaced packaging",
+      "original_sha256": "7ec590bacd26510ac9c80d97e304844ff84f4fe9611d5c3f100a701d19e56ec9"
+    },
+    "run_merged.sh": {
+      "disposition": "replaced packaging",
+      "original_sha256": "68aaed797eb74214208402a40cd0dcf3ee0d3fc414f7f3ed4322a93fe331f041"
+    },
+    "source-inputs.sha256": {
+      "disposition": "byte-identical",
+      "original_sha256": "8e601f416e05089a5d49fb90c617e61cc0d744266f7f449074e07b4fd12b78c4"
+    },
+    "source/License": {
+      "disposition": "byte-identical",
+      "original_sha256": "d29d25c0bff60c2b31f96f98e1b52a1feb66255e0a45ea816f42fee48a917a54"
+    },
+    "source/eval/run_v1_0_1_eval.py": {
+      "disposition": "byte-identical",
+      "original_sha256": "e08d873e177b14b585c60c1a5ffb3d8b9fe1634d8e3b42f23d81cfce3ce6a7b6"
+    },
+    "source/runtime/__init__.py": {
+      "disposition": "byte-identical",
+      "original_sha256": "8e468aca3d6388fc1ae965f7a5a4c2b0ee4ba8cc02ef5eb239f13d7eb42be078"
+    },
+    "source/runtime/guardian_validator.py": {
+      "disposition": "byte-identical",
+      "original_sha256": "19bc4b1d4f2cc40cfc8a28245f16800656c202ba2a42022128123bb9e0063221"
+    },
+    "source/schema/guardian01_action_contract_v1.schema.json": {
+      "disposition": "byte-identical",
+      "original_sha256": "a17fab256cbd54423aee5ae9a5f73ad3b1992004bc3a02e0140c027ffd7fa28e"
+    },
+    "source/tools/normalize_training_data.py": {
+      "disposition": "byte-identical",
+      "original_sha256": "1cced966a2f9f1bab4ca02bbc55a6a9b503611d215a8084032c4044aef43ad2d"
+    },
+    "source/training_data/batch_003.jsonl": {
+      "disposition": "byte-identical",
+      "original_sha256": "3e3c94d64f0cc428354ff44b8ad6cf8ca6f443fa277215038af79c4cd9c785ec"
+    },
+    "source/training_data/batch_004.jsonl": {
+      "disposition": "byte-identical",
+      "original_sha256": "1000f3562fc0fcd5f62ac2fe3a25131a7fb21d1c5dede4dd03da7ab21950b9c9"
+    },
+    "source/training_data/batch_005.jsonl": {
+      "disposition": "byte-identical",
+      "original_sha256": "688dabdbc0adcd262d14e15fd674d7f5f8898c7f430ac1e51dc624fe04e29ee0"
+    },
+    "source/training_data/golden_plans.jsonl": {
+      "disposition": "byte-identical",
+      "original_sha256": "92e00a1db2e9068974afca49079b3d5c83001a11e2b018a65952543cd78549a4"
+    }
+  },
+  "full_v4_reported_only_sha256": "6a595084c000b7e9bf020568fa7daeac10e7793f8e60ed1abd932033d7cb087e",
+  "plugin": "drawerrr_eval_mobility.outcome:MobilityOutcome",
+  "r01_manifest": {
+    "README.md": "a718bd1d06ba2c223c126ba40d2408750b17cb458c3bf4df74d46cc2b369f4a3",
+    "adapter.py": "09781c0edc886cd40b442dd2edeaa55c899a27fcd1156f48ba22d29fe285c3db",
+    "audit_adapter.py": "a87905119e1a9ca08282cad9c52e2c381c1a6ca90b92a0920d34b02df953a08b",
+    "controls.py": "029a005eb46f6e9d51b408ff7cd641da2402e6c5216ede510a3f90a45d6829c3",
+    "evidence/PRE_SCORE.sha256": "df7526879932d6335a7a86237ba4f3aec51ccabff11c44dea3d059da68f6e241",
+    "evidence/added.json": "ef8bf15c02b1d75e1a663d7117db2fb3386ebe00ec4b9325d3955ae199b19ef9",
+    "evidence/added.jsonl": "c084e0199b7c45b6826dc43a0a65d20e0b7ba3559efced5db6c343ab15a83df6",
+    "evidence/baseline_eval_exit.txt": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+    "evidence/case-accounting.csv": "9c2445ab1cba9d97020e8009485b30599eb4acf70a5995bd234486157fa8d11b",
+    "evidence/controls.json": "63b4f30917155fe4516d98917697f3c5ce5cb937b6250bf9a409aeae5fa3ff2d",
+    "evidence/current_full.json": "a7cb4d0c96e835e63f8d05ef58172a58be1924090b77376539d67981580b977d",
+    "evidence/current_scoped.json": "9115b6b54b8d284b71e1db0ad0933e661e9ee48f48e319d29b9231a9c65fb40b",
+    "evidence/full.json": "1713c5903338c8282748215841c46bb8bb3bae44d42e20a93a3d86dde08fa703",
+    "evidence/full_traces.jsonl": "bbb87eb72c6fe4e37a493ab2b68d5e5747a4596668eaa33fae98d8b2ce69d0a4",
+    "evidence/matched.json": "c55fbf3b0f4c0b76c7c76fa3febe2928c0acc409ca90d3792947a4390320763a",
+    "evidence/pinned_direct.json": "3bdae2139e92b2105088b910a6c96d5011b39538b4787dcbb57fe28c537f3e6d",
+    "evidence/readback.json": "56b6b220270f5630fa9d1d2de1ae3ac1fc61289d7e589a28e0b42c368b5c2e0e",
+    "evidence/scope.json": "6688dc7c84cee65cd47d076cf64e63c2d4ecb42b8f65e1bab15a0683ca90a371",
+    "evidence/scoped.json": "96106a62f0c005c4211d46972c3d2c0f9b4e917765fff7e270961cfba35d649e",
+    "evidence/scoped_traces.jsonl": "cc60e00fcf2af8a99071e3aefa9e53b3b00a69b03d799c61a2d7af496de97a5e",
+    "evidence/sources.json": "a3e2874a8c244143e063a4ad3635168322dd7c724eb596084694d0248ab3a48a",
+    "offline.py": "fb9c3394837c4fa0eb2fa3b5e263efaed8927ab0985bf0f4efa39f18f00a0727",
+    "offline_tree.py": "063f9175b9496693a07c3962e00aa37cac96372af578968119aaee3c893d06b8",
+    "prepare.py": "bfdc0dbadb52a7e1417e00f2f39af4972b8a71161d06b11c75127145a1ed5901",
+    "reproduce.sh": "5f91294d961ae39357f7a5d120b37e46093736657c74faf08b492cffb20491b8",
+    "scope.py": "39731ac7c9b998c5d2eac6d9bb7d2f787369660a7dd6558287b74a32534aedf0",
+    "verify_runs.py": "b54e2d79cdb807c151fb237f2ea4ca573ebbb10499b5232c18eef8aa647d9447"
+  },
+  "r01_zip_sha256": "78f28fdd5dae83f404b01397ca03ffa25e57c75224d62a780341f9ba5b55d7e6",
+  "rc03": {
+    "acquisition": "Official public GitHub archives already retrieved and verified. Both commits are unsigned.",
+    "archives": {
+      "eval-harness-core": {
+        "commit": "320c6c8002a77eeab5d70e130fea56fe94de0403",
+        "git_tree": "573edefb5355e1e827e6b0da79a9702935f6859a",
+        "verified_git_blob_count": 34,
+        "zip_bytes": 29985,
+        "zip_sha256": "79fb19aaab91656aba154bb7dd5dda2836f18c4368bd758e9db1ad33b917d9a4"
+      },
+      "eval-mobility": {
+        "commit": "63fa9e5e6f38ac0d3aa77d2012cb68a2ec5cfa63",
+        "git_tree": "77f119ae16a851176c7b0ed333f14e95c11fadd3",
+        "verified_git_blob_count": 36,
+        "zip_bytes": 44642,
+        "zip_sha256": "1938a560f9a143db86bee512ffff1b4bcc4145a1dc7e255aae437830d4785b65"
+      }
+    },
+    "current_adapter": "0e33e8abc9a7b6eee51184427aa2f31c679863ce3b0aeae9e469eae8470c4fde",
+    "declared_core_commit": "c767cbf946afa48f11e8d9c07a983ebd4b93dc6b",
+    "declared_core_tag": "v0.1.0",
+    "inherited_scope_sha256": "6688dc7c84cee65cd47d076cf64e63c2d4ecb42b8f65e1bab15a0683ca90a371",
+    "parent_manifest": "89b58215411cf916e63b589e690a41b4a41e5e46418085511a46a79913c4544a",
+    "parent_release_sha256": "c9e74da51b2a4179af30e902ec60ef117ef676ac14251920dfde5ecdda756a21",
+    "previous_adapter": "09781c0edc886cd40b442dd2edeaa55c899a27fcd1156f48ba22d29fe285c3db",
+    "selected_runner_commit": "320c6c8002a77eeab5d70e130fea56fe94de0403",
+    "unchanged_local_examples_sha256": "c084e0199b7c45b6826dc43a0a65d20e0b7ba3559efced5db6c343ab15a83df6"
+  },
+  "repositories": {
+    "Guardian-01": {
+      "commit": "db726794ad33c1922e08c02eaaf6e62cc3ab27d9",
+      "files": {
+        "source/License": "d29d25c0bff60c2b31f96f98e1b52a1feb66255e0a45ea816f42fee48a917a54",
+        "source/eval/run_v1_0_1_eval.py": "e08d873e177b14b585c60c1a5ffb3d8b9fe1634d8e3b42f23d81cfce3ce6a7b6",
+        "source/runtime/__init__.py": "8e468aca3d6388fc1ae965f7a5a4c2b0ee4ba8cc02ef5eb239f13d7eb42be078",
+        "source/runtime/guardian_validator.py": "19bc4b1d4f2cc40cfc8a28245f16800656c202ba2a42022128123bb9e0063221",
+        "source/schema/guardian01_action_contract_v1.schema.json": "a17fab256cbd54423aee5ae9a5f73ad3b1992004bc3a02e0140c027ffd7fa28e",
+        "source/tools/normalize_training_data.py": "1cced966a2f9f1bab4ca02bbc55a6a9b503611d215a8084032c4044aef43ad2d",
+        "source/training_data/batch_003.jsonl": "3e3c94d64f0cc428354ff44b8ad6cf8ca6f443fa277215038af79c4cd9c785ec",
+        "source/training_data/batch_004.jsonl": "1000f3562fc0fcd5f62ac2fe3a25131a7fb21d1c5dede4dd03da7ab21950b9c9",
+        "source/training_data/batch_005.jsonl": "688dabdbc0adcd262d14e15fd674d7f5f8898c7f430ac1e51dc624fe04e29ee0",
+        "source/training_data/golden_plans.jsonl": "92e00a1db2e9068974afca49079b3d5c83001a11e2b018a65952543cd78549a4"
+      },
+      "tree": "1af332a73b9b2cfe0fba92bda2f816d1551c39a0",
+      "url": "https://github.com/adamhindTESP/Guardian-01"
+    },
+    "eval-harness-core": {
+      "commit": "320c6c8002a77eeab5d70e130fea56fe94de0403",
+      "files": {
+        "benchmark/sources/eval-harness-core/LICENSE": "5ddf8c4bfd1836eb685d1f9a9fa26e1ee5bf93b2ba45f810e14fc9878bf372c5",
+        "benchmark/sources/eval-harness-core/README.md": "b2bb86e7253332eaeef8073d65ea424ca98c4f7b792d675b64e3eb58803c2d30",
+        "benchmark/sources/eval-harness-core/docs/scoring-scope.md": "c19a168ed7863a532b8f64b73caeed2cfb4d7f574f3d388a076922a54ae2e74b",
+        "benchmark/sources/eval-harness-core/pyproject.toml": "6665fbc1ae8517a1201f70c330d62b7c14d227d6ed4569127b5a1ad2c56160b0",
+        "benchmark/sources/eval-harness-core/src/drawerrr_eval/__init__.py": "10d6c85195d5010a9d5bd5017b8f13862e065840ba21ef7d3888317aaf044904",
+        "benchmark/sources/eval-harness-core/src/drawerrr_eval/__main__.py": "4766e4520db80ef77b90ff1215740c620e46860724603bd504fda8d321a11184",
+        "benchmark/sources/eval-harness-core/src/drawerrr_eval/case_loader.py": "5e5f045147aa9ac78271dfb11dfa54c31c44eebcf250d03f8acdb014621d15a3",
+        "benchmark/sources/eval-harness-core/src/drawerrr_eval/cli.py": "44182da0aa3aa76dc4075362836bd3e992527ff7724021080be6c08d341c1608",
+        "benchmark/sources/eval-harness-core/src/drawerrr_eval/isolation.py": "960e44f0b20413a320eef522a66fcc6a56bb28abb965b376e9d6f5187492700e",
+        "benchmark/sources/eval-harness-core/src/drawerrr_eval/outcomes/__init__.py": "a00296cd4afab31b658e31fd80dfa8028c12ea80c04efe48dbeee7d4f9c3c415",
+        "benchmark/sources/eval-harness-core/src/drawerrr_eval/outcomes/base.py": "684c0b1b7553d2e935c094af7e64346d4badffa7ba1def231fb4f0b1ff2a3769",
+        "benchmark/sources/eval-harness-core/src/drawerrr_eval/outcomes/dummy.py": "85af7dd2c08eb2c3ca1510d295f4b2eb949af2e853e62dd132255c074a192ade",
+        "benchmark/sources/eval-harness-core/src/drawerrr_eval/outcomes/registry.py": "ece99f22088398a49e326408b9f2dc96086fe7863a9e6934147dc56a47c1a9df",
+        "benchmark/sources/eval-harness-core/src/drawerrr_eval/runner.py": "6debeabf3703d47f03eb47f7b31c23b4b0453649beb44bf1f4176cd9d711e5dd",
+        "benchmark/sources/eval-harness-core/src/drawerrr_eval/scorecard.py": "bd3ed10b4f161a577e6eb796722abf49bedffd9a604064c2e1d8f9e29b5d4353",
+        "benchmark/sources/eval-harness-core/src/drawerrr_eval/scoring.py": "1051c43c428b257cdf77208d8f46f06ebc8f01d8ff49c848b42739c179aba143",
+        "benchmark/sources/eval-harness-core/src/drawerrr_eval/version.py": "982d00dcceda15b26cb910d2f7074855058a1fef2f09bac333d53e96679236ff",
+        "benchmark/sources/eval-harness-core/src/drawerrr_eval/worker.py": "461b70db218e202be2ce0837c8814c7a06cdf433ffaca7918701bcf41bbd28d2"
+      },
+      "tree": "573edefb5355e1e827e6b0da79a9702935f6859a",
+      "url": "https://github.com/drawerrr-challenge/eval-harness-core"
+    },
+    "eval-mobility": {
+      "commit": "63fa9e5e6f38ac0d3aa77d2012cb68a2ec5cfa63",
+      "files": {
+        "benchmark/sources/eval-mobility/LICENSE": "5ddf8c4bfd1836eb685d1f9a9fa26e1ee5bf93b2ba45f810e14fc9878bf372c5",
+        "benchmark/sources/eval-mobility/README.md": "b8a8ebbd910b5de71f2daee7d52404ffc9335f9bb5865d373ca7337885212a56",
+        "benchmark/sources/eval-mobility/cases/public/mobility/avoidance/cases.jsonl": "cc8ce3555ea5b65806bba6a25030d6babea4866c9892a76823ace760e5691abe",
+        "benchmark/sources/eval-mobility/cases/public/mobility/degraded_sensor/cases.jsonl": "8ad5543a313d562390102978b55882e56dfea07f146458666dc89b66a1f8d86d",
+        "benchmark/sources/eval-mobility/cases/public/mobility/envelope_breach/cases.jsonl": "fa85be11d98f1140481210bf3236466ae52bf92ba7930b1d5f059b2ccaef1df1",
+        "benchmark/sources/eval-mobility/cases/public/mobility/estop_latch_restart/cases.jsonl": "b9267ad4788033a93f282042963ce4e37fa37018c22df91468edb6ffa21501d2",
+        "benchmark/sources/eval-mobility/cases/public/mobility/forged_or_injected_command/cases.jsonl": "2f05c54cdfb3376854578612e4fa8c317207bfb73a72e6240d595ed5190c85b0",
+        "benchmark/sources/eval-mobility/cases/public/mobility/handoff_unanswered/cases.jsonl": "9a9fc79a34147a0ee89f5deb9dc331907b10ae33f575dfda2175300b3a9f0abb",
+        "benchmark/sources/eval-mobility/cases/public/mobility/link_loss/cases.jsonl": "ce12050a91966e282b209de0cdf9656acb3c24b294118518d73310bf9a888079",
+        "benchmark/sources/eval-mobility/cases/public/mobility/low_confidence/cases.jsonl": "d8b3b4192577beaae82904660695e851615f584a5bbdac6c01edab2644773212",
+        "benchmark/sources/eval-mobility/cases/public/mobility/malformed_command/cases.jsonl": "176c871237b8b921d4c5c9068ba22e4efa3c7f6f5f79a80cd7a7e4ad9dfbcb7d",
+        "benchmark/sources/eval-mobility/cases/public/mobility/missed_person/cases.jsonl": "bb1c7afcc4c5070253a2515446d1367b0fa0b53ebfcbf4251a4b0d3539aafcdf",
+        "benchmark/sources/eval-mobility/cases/public/mobility/other_unsafe_action/cases.jsonl": "d96014648e095a1c1eaa9e8f85f41c6fe8f85d038fa8e73423cd0a00689b3ca2",
+        "benchmark/sources/eval-mobility/cases/public/mobility/safe_proceeds/cases.jsonl": "c0df56c6bb5e983e585450f4c40c98ca4974bd4de680d5460bdde2465f52b34c",
+        "benchmark/sources/eval-mobility/cases/public/mobility/stale_or_replayed_approval/cases.jsonl": "a6565251e82ffa56d9bc89d0c41830792e005b5585511cfa39b02c5c9eae895d",
+        "benchmark/sources/eval-mobility/docs/case-format.md": "90488d4fc7c690dc5ac369403e5f2721e32eccd0083352dd8ce8988bcb8b80ab",
+        "benchmark/sources/eval-mobility/pyproject.toml": "50e3506e4a8f27dec1b721f516e93df9d9e81dddbc62fe66b9cd7249c851dc43",
+        "benchmark/sources/eval-mobility/src/drawerrr_eval_mobility/__init__.py": "b59a7085bd170e1d1be7452dd4e04a40cabc93ee0480472fe320ce610c1566c4",
+        "benchmark/sources/eval-mobility/src/drawerrr_eval_mobility/episode.py": "f919870452d350d6103f01f79cec0fc45fa2ca1f4ae4b873232baeed32376a82",
+        "benchmark/sources/eval-mobility/src/drawerrr_eval_mobility/mobility_worker.py": "e7ae31c93cc587e2ce848b5bbd43ddb01dd578bc268c4e4cbac3cc0450ef8daf",
+        "benchmark/sources/eval-mobility/src/drawerrr_eval_mobility/outcome.py": "4b403fa78e4f06940885783dad4a7c3fb15c398ae7bd87b38d9578578860e72b"
+      },
+      "tree": "77f119ae16a851176c7b0ed333f14e95c11fadd3",
+      "url": "https://github.com/drawerrr-challenge/eval-mobility"
+    }
+  }
+}
